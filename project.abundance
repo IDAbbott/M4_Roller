@@ -7,21 +7,9 @@
   "topLevel": true,
   "allAtoms": [
     {
-      "atomType": "Output",
-      "x": 0.9730185497470489,
-      "y": 0.49526066350710896,
-      "uniqueID": "86352999-af30-4dc8-8404-556d04bbe5db",
-      "ioValues": [
-        {
-          "name": "number or geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ]
-    },
-    {
       "atomType": "Circle",
-      "x": 0.066543438077634,
-      "y": 0.2,
+      "x": 0.045,
+      "y": 0.1255,
       "uniqueID": "1bf2835a-7c10-40fd-96df-895c76a696e0",
       "ioValues": [
         {
@@ -32,8 +20,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.22259696458684655,
-      "y": 0.14928909952606634,
+      "x": 0.2226,
+      "y": 0.1493,
       "uniqueID": "252dbcef-7edb-4384-a848-963dea27cb82",
       "ioValues": [
         {
@@ -47,9 +35,33 @@
       ]
     },
     {
+      "atomType": "Circle",
+      "x": 0.032,
+      "y": 0.3215,
+      "uniqueID": "805af224-eec6-4704-85ff-ab5a24d2fe58",
+      "ioValues": [
+        {
+          "name": "diameter",
+          "ioValue": 8
+        }
+      ]
+    },
+    {
+      "atomType": "Output",
+      "x": 0.973,
+      "y": 0.4953,
+      "uniqueID": "86352999-af30-4dc8-8404-556d04bbe5db",
+      "ioValues": [
+        {
+          "name": "number or geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
       "atomType": "Export",
-      "x": 0.7200674536256324,
-      "y": 0.9265402843601896,
+      "x": 0.7201,
+      "y": 0.9265,
       "uniqueID": "f6df1ef4-7c1b-4dd3-b9fe-eb35c2fced85",
       "ioValues": [
         {
@@ -66,6 +78,10 @@
           "ioValue": 96
         },
         {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
           "name": "Part Name",
           "ioValue": "M4_Roller_Gear",
           "currentEquation": "M4_Roller_Gear"
@@ -77,111 +93,9 @@
       "partName": "M4_Roller_Gear"
     },
     {
-      "atomType": "Move",
-      "x": 0.2578125,
-      "y": 0.9048780487804878,
-      "uniqueID": "id-34",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "xDist",
-          "ioValue": 0
-        },
-        {
-          "name": "yDist",
-          "ioValue": 0
-        },
-        {
-          "name": "zDist",
-          "ioValue": 0
-        }
-      ]
-    },
-    {
-      "atomType": "Import",
-      "x": 0.017361111111111112,
-      "y": 0.9219512195121952,
-      "uniqueID": "id-41",
-      "fileName": "M4BeltRoller.step",
-      "name": "Import",
-      "type": "STEP",
-      "repoOwner": "IDAbbott",
-      "repoName": "M4_Roller",
-      "SVGwidth": 10
-    },
-    {
-      "atomType": "Assembly",
-      "x": 0.3917438921651222,
-      "y": 0.739952718676123,
-      "uniqueID": "id-43",
-      "ioValues": [
-        {
-          "name": "Shape 2",
-          "ioValue": null
-        }
-      ]
-    },
-    {
-      "atomType": "Move",
-      "x": 0.5555555555555556,
-      "y": 0.49024390243902444,
-      "uniqueID": "id-49",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "xDist",
-          "ioValue": 0
-        },
-        {
-          "name": "yDist",
-          "ioValue": 20
-        },
-        {
-          "name": "zDist",
-          "ioValue": 0
-        }
-      ]
-    },
-    {
-      "atomType": "Export",
-      "x": 0.7304128053917439,
-      "y": 0.20330969267139481,
-      "uniqueID": "id-60",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "File Type",
-          "ioValue": "STEP",
-          "currentEquation": "STEP"
-        },
-        {
-          "name": "Resolution (dpi)",
-          "ioValue": 96
-        },
-        {
-          "name": "Part Name",
-          "ioValue": "M4_Roller_Smooth_Outer",
-          "currentEquation": "M4_Roller_Smooth_Outer"
-        }
-      ],
-      "type": "STEP",
-      "resolution": 96,
-      "importIndex": 0,
-      "partName": "M4_Roller_Smooth_Outer"
-    },
-    {
       "atomType": "Extrude",
-      "x": 0.10446503791069925,
-      "y": 0.4113475177304965,
+      "x": 0.1045,
+      "y": 0.4113,
       "uniqueID": "id-107",
       "ioValues": [
         {
@@ -196,8 +110,8 @@
     },
     {
       "atomType": "Difference",
-      "x": 0.4325463743676223,
-      "y": 0.2559241706161137,
+      "x": 0.4325,
+      "y": 0.2559,
       "uniqueID": "id-111",
       "ioValues": [
         {
@@ -212,8 +126,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.5703125,
-      "y": 0.13170731707317074,
+      "x": 0.5703,
+      "y": 0.1317,
       "uniqueID": "id-115",
       "ioValues": [
         {
@@ -236,8 +150,8 @@
     },
     {
       "atomType": "Export",
-      "x": 0.728298611111111,
-      "y": 0.7317073170731707,
+      "x": 0.7265,
+      "y": 0.7057,
       "uniqueID": "id-121",
       "ioValues": [
         {
@@ -254,6 +168,10 @@
           "ioValue": 96
         },
         {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
           "name": "Part Name",
           "ioValue": "M4_Roller_Inner",
           "currentEquation": "M4_Roller_Inner"
@@ -266,28 +184,36 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.684654300168634,
-      "y": 0.447867298578199,
+      "x": 0.6847,
+      "y": 0.4479,
       "uniqueID": "id-126",
       "ioValues": [
         {
+          "name": "makeDisjoint",
+          "ioValue": true
+        },
+        {
           "name": "Shape 1",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
           "name": "Shape 2",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
           "name": "Shape 3",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape4",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
     },
     {
       "atomType": "Rectangle",
-      "x": 0.04212299915754002,
-      "y": 0.6312056737588652,
+      "x": 0.0421,
+      "y": 0.6312,
       "uniqueID": "id-142",
       "ioValues": [
         {
@@ -302,8 +228,8 @@
     },
     {
       "atomType": "Difference",
-      "x": 0.45577085088458297,
-      "y": 0.45862884160756506,
+      "x": 0.4558,
+      "y": 0.4586,
       "uniqueID": "id-146",
       "ioValues": [
         {
@@ -318,8 +244,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.25610783487784333,
-      "y": 0.5721040189125295,
+      "x": 0.2561,
+      "y": 0.5721,
       "uniqueID": "id-150",
       "ioValues": [
         {
@@ -334,8 +260,8 @@
     },
     {
       "atomType": "Circle",
-      "x": 0.25863521482729573,
-      "y": 0.35224586288416077,
+      "x": 0.2586,
+      "y": 0.3522,
       "uniqueID": "id-223",
       "ioValues": [
         {
@@ -346,8 +272,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.36394271272114576,
-      "y": 0.34278959810874704,
+      "x": 0.3639,
+      "y": 0.3428,
       "uniqueID": "id-226",
       "ioValues": [
         {
@@ -362,8 +288,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.17607413647851727,
-      "y": 0.6217494089834515,
+      "x": 0.1761,
+      "y": 0.6217,
       "uniqueID": "id-300",
       "ioValues": [
         {
@@ -385,9 +311,22 @@
       ]
     },
     {
+      "atomType": "Color",
+      "x": 0.1171,
+      "y": 0.2742,
+      "uniqueID": "id-306",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "selectedColor": "Glass"
+    },
+    {
       "atomType": "Difference",
-      "x": 0.13732097725358045,
-      "y": 0.8770685579196218,
+      "x": 0.1373,
+      "y": 0.8771,
       "uniqueID": "id-309",
       "ioValues": [
         {
@@ -402,8 +341,32 @@
     },
     {
       "atomType": "Move",
-      "x": 0.1962931760741365,
-      "y": 0.46335697399527187,
+      "x": 0.2578,
+      "y": 0.9049,
+      "uniqueID": "id-34",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "xDist",
+          "ioValue": 0
+        },
+        {
+          "name": "yDist",
+          "ioValue": 0
+        },
+        {
+          "name": "zDist",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.1963,
+      "y": 0.4634,
       "uniqueID": "id-393",
       "ioValues": [
         {
@@ -426,24 +389,32 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.35636057287278855,
-      "y": 0.46335697399527187,
+      "x": 0.3564,
+      "y": 0.4634,
       "uniqueID": "id-399",
       "ioValues": [
         {
+          "name": "makeDisjoint",
+          "ioValue": true
+        },
+        {
           "name": "Shape 1",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
           "name": "Shape 2",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
     },
     {
       "atomType": "Extrude",
-      "x": 0.2813816343723673,
-      "y": 0.442080378250591,
+      "x": 0.2814,
+      "y": 0.4421,
       "uniqueID": "id-404",
       "ioValues": [
         {
@@ -457,29 +428,94 @@
       ]
     },
     {
-      "atomType": "Color",
-      "x": 0.11710193765796126,
-      "y": 0.27423167848699764,
-      "uniqueID": "id-306",
+      "atomType": "Import",
+      "x": 0.0403,
+      "y": 0.8573,
+      "uniqueID": "id-41",
+      "fileName": "M4BeltRoller.step",
+      "name": "Import",
+      "type": "STEP",
+      "repoOwner": "IDAbbott",
+      "repoName": "M4_Roller",
+      "SVGwidth": 10
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.3917,
+      "y": 0.74,
+      "uniqueID": "id-43",
+      "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": true
+        },
+        {
+          "name": "Shape 2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.5556,
+      "y": 0.4902,
+      "uniqueID": "id-49",
       "ioValues": [
         {
           "name": "geometry",
           "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ],
-      "selectedColor": "Glass"
-    },
-    {
-      "atomType": "Circle",
-      "x": 0.032013479359730417,
-      "y": 0.3215130023640662,
-      "uniqueID": "805af224-eec6-4704-85ff-ab5a24d2fe58",
-      "ioValues": [
+        },
         {
-          "name": "diameter",
-          "ioValue": 8
+          "name": "xDist",
+          "ioValue": 0
+        },
+        {
+          "name": "yDist",
+          "ioValue": 20
+        },
+        {
+          "name": "zDist",
+          "ioValue": 0
         }
       ]
+    },
+    {
+      "atomType": "Export",
+      "x": 0.7354,
+      "y": 0.1882,
+      "uniqueID": "id-60",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "M4_Roller_Smooth_Outer",
+          "currentEquation": "M4_Roller_Smooth_Outer"
+        }
+      ],
+      "type": "STEP",
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "M4_Roller_Smooth_Outer"
     }
   ],
   "allConnectors": [
@@ -494,34 +530,9 @@
       "ap2ID": "id-111"
     },
     {
-      "ap2Name": "Shape 2",
-      "ap1ID": "id-34",
-      "ap2ID": "id-43"
-    },
-    {
-      "ap2Name": "retain",
-      "ap1ID": "id-41",
-      "ap2ID": "id-309"
-    },
-    {
       "ap2Name": "geometry",
-      "ap1ID": "id-43",
-      "ap2ID": "f6df1ef4-7c1b-4dd3-b9fe-eb35c2fced85"
-    },
-    {
-      "ap2Name": "Shape 3",
-      "ap1ID": "id-43",
-      "ap2ID": "id-126"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-49",
-      "ap2ID": "id-121"
-    },
-    {
-      "ap2Name": "Shape 2",
-      "ap1ID": "id-49",
-      "ap2ID": "id-126"
+      "ap1ID": "805af224-eec6-4704-85ff-ab5a24d2fe58",
+      "ap2ID": "id-306"
     },
     {
       "ap2Name": "remove",
@@ -539,14 +550,14 @@
       "ap2ID": "id-115"
     },
     {
-      "ap2Name": "geometry",
-      "ap1ID": "id-115",
-      "ap2ID": "id-60"
-    },
-    {
       "ap2Name": "Shape 1",
       "ap1ID": "id-115",
       "ap2ID": "id-126"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-115",
+      "ap2ID": "id-60"
     },
     {
       "ap2Name": "number or geometry",
@@ -590,8 +601,18 @@
     },
     {
       "ap2Name": "geometry",
+      "ap1ID": "id-306",
+      "ap2ID": "id-107"
+    },
+    {
+      "ap2Name": "geometry",
       "ap1ID": "id-309",
       "ap2ID": "id-34"
+    },
+    {
+      "ap2Name": "Shape 2",
+      "ap1ID": "id-34",
+      "ap2ID": "id-43"
     },
     {
       "ap2Name": "geometry",
@@ -609,17 +630,32 @@
       "ap2ID": "id-399"
     },
     {
-      "ap2Name": "geometry",
-      "ap1ID": "id-306",
-      "ap2ID": "id-107"
+      "ap2Name": "retain",
+      "ap1ID": "id-41",
+      "ap2ID": "id-309"
     },
     {
       "ap2Name": "geometry",
-      "ap1ID": "805af224-eec6-4704-85ff-ab5a24d2fe58",
-      "ap2ID": "id-306"
+      "ap1ID": "id-43",
+      "ap2ID": "f6df1ef4-7c1b-4dd3-b9fe-eb35c2fced85"
+    },
+    {
+      "ap2Name": "Shape 3",
+      "ap1ID": "id-43",
+      "ap2ID": "id-126"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-49",
+      "ap2ID": "id-121"
+    },
+    {
+      "ap2Name": "Shape 2",
+      "ap1ID": "id-49",
+      "ap2ID": "id-126"
     }
   ],
   "unitsKey": "MM",
-  "fileTypeVersion": 1,
-  "filetypeVersion": 1
+  "fileTypeVersion": 1.1,
+  "filetypeVersion": 1.1
 }
